@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Model / prediction artifacts
+*.joblib
+predictions.csv
+
+# OS files
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
